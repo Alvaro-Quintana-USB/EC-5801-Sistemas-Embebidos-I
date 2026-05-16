@@ -260,29 +260,32 @@ def bus_write(memory_type,pos_write,val_write):
 
 
 # Main #
+if __name__ == "__main__":
     
-"""      
-F = Matrix(2,2,3,4,2,1)
-H = Matrix(2,2,2,2,6,7)
-K = F * H
-F.print_matrix()
-H.print_matrix()
-K.print_matrix()
-"""
-#### #### ####
-"""
-X = Vector(2,3,4)
-Y = Vector(5,6,7)
-X.sum_scalar(2,0,0)
-Y.mul_scalar(-2,2,1)
-X.magnitude()
-"""
+    """   
+    F = Matrix(2,2,3,4,2,1)
+    H = Matrix(2,2,2,2,6,7)
+    K = F * H
+    F.print_matrix()
+    H.print_matrix()
+    K.print_matrix()
+    """
+    
+    #### #### ####
+    
+    """
+    X = Vector(2,3,4)
+    Y = Vector(5,6,7)
+    X.sum_scalar(2,0,0)
+    Y.mul_scalar(-2,2,1)
+    X.magnitude()
+    """
 
-#### #### ####
-
-A = SRAM(40)
-B = RAM(40)
-C = HARD_DRIVE(40)
-A.Read(25)
-bus_write(HARD_DRIVE(50),4,1)
-C.Write(20,4)
+    #### #### ####
+    
+    A = SRAM(40)
+    B = RAM(40)
+    C = HARD_DRIVE(40)
+    A.Read(25)
+    bus_write(HARD_DRIVE(50),4,1)
+    C.Write(20,4)
