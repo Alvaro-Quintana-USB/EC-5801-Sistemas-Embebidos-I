@@ -5,11 +5,13 @@
     ALVARO QUINTANA - 2010519
     
     TAREA N1: CLASES, HERENCIA, POLIFORMISMO
-    ULTIMA ACTUALIZACION: 15/05/26
+    ULTIMA ACTUALIZACION: 16/05/26
 """
 
 # Utilice esta libreria (integrada en Python) para simular los delay 
 import time
+
+# Utilice esta libreria (integrada en Python) para generar el los elementos random de la data
 import random
 
 
